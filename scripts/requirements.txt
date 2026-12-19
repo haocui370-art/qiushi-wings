@@ -1,0 +1,5 @@
+av>=13
+numpy>=1.26
+opencv-python-headless>=4.10
+imageio-ffmpeg>=0.5
+moderngl>=5.10
