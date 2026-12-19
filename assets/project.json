@@ -1,0 +1,24 @@
+{
+  "audio": {"file": "media/music.wav", "start": 0, "speed": 1, "gain_db": -1},
+  "identity": {
+    "seal": "media/seal.png",
+    "core": null,
+    "name": null,
+    "motto": null
+  },
+  "shots": {
+    "book":   {"file": "@book"},
+    "sun":    {"file": "media/sun.mp4",    "start": 0},
+    "tree":   {"file": "media/tree.mp4",   "start": 0},
+    "wings":  {"file": "media/wings.mp4",  "start": 0},
+    "oars":   {"file": "media/oars.mp4",   "start": 0},
+    "orb_a":  {"file": "media/orb_a.mp4",  "start": 0},
+    "orb_b":  {"file": "media/orb_b.mp4",  "start": 0},
+    "flock":  {"file": "media/flock.mp4",  "start": 0},
+    "hero":   {"file": "media/hero.mp4",   "start": 0},
+    "day":    {"file": "media/day.mp4",    "start": 0},
+    "lake":   {"file": "media/lake.mp4",   "start": 0},
+    "gate":   {"file": "media/gate.mp4",   "start": 0},
+    "night":  {"file": "media/night.mp4",  "start": 0}
+  }
+}
