@@ -1,0 +1,4 @@
+interface:
+  display_name: "求是之翼 · 校徽短片"
+  short_description: "以固定光环串起实拍镜头，让隐藏的校徽轮廓在音乐重拍上显形"
+  default_prompt: "用 $qiushi-wings 为我的学校做一条《求是之翼》风格的 34 秒横版短片，先从校徽中找形状，再用实拍镜头揭晓。"
